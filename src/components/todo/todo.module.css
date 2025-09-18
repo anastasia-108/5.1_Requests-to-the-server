@@ -1,0 +1,10 @@
+.todo {
+	padding: 10px;
+	border-bottom: 1px solid gray;
+}
+
+.checkbox {
+	margin-right: 10px;
+	width: 15px;
+	height: 15px;
+}
